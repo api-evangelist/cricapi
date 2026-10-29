@@ -1,4 +1,4 @@
-# CricAPI (cricapi)
+# CricAPI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,61 +64,162 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CricAPI is a cricket data API platform that has provided free, high-performance cricket data since September 2015, originally at cricapi.com and now operating as CricketData.org following an acquisition in December 2021. The API delivers live scores, ball-by-ball updates, match details, player statistics, team rankings, schedules, and fantasy cricket scorecard data for international and domestic tournaments including ICC events, IPL, T20I, BBL, and PSL. Historical match data is available back to 2000 and the platform is ISO 9001:2015 certified.
+CricAPI (now operating as CricketData.org) is a cricket data API platform that has provided free, high-performance cricket data since September 2015. The API delivers live scores, ball-by-ball updates, match details, player statistics, team rankings, schedules, and fantasy cricket scorecard data for international and domestic tournaments including ICC, IPL, T20, BBL, and PSL. Developers can access historical match data going back to 2000, widgets for website integration, and a fantasy cricket API designed for league operators. The platform is ISO 9001:2015 certified and uses its own AI engine with human data entry rather than scraping third-party sources.
 
-**APIs.json:** https://raw.githubusercontent.com/api-evangelist/cricapi/refs/heads/main/apis.yml
+**Areas:** Cricket · Sports · Live Scores · Player Statistics · Match Data · Fantasy Cricket · Ball-By-Ball · Team Rankings · Schedule · Sports Data
 
-**Naftiko:** https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=cricapi-api-evangelist&utm_content=repo
+## CricAPI on APIs.io
 
-## Tags
+Everything profiled for CricAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cricapi/](https://apis.io/providers/cricapi/)** — or go straight to one of the APIs or properties below.
 
-Cricket, Sports, Live Scores, Player Statistics, Match Data, Fantasy Cricket, Ball-by-Ball, Team Rankings, Schedules, Sports Data
+### APIs (6)
 
-## APIs
+- [CricAPI Fantasy API](https://apis.io/apis/cricapi/cricapi-fantasy-api/) — Fantasy cricket squad, scorecard, and points
+- [CricAPI Generic API](https://apis.io/apis/cricapi/cricapi-generic-api/) — Generic helper data (countries, flags)
+- [CricAPI Info API](https://apis.io/apis/cricapi/cricapi-info-api/) — Detailed info endpoints for series, matches, and players
+- [CricAPI Matches API](https://apis.io/apis/cricapi/cricapi-matches-api/) — All matches and current live matches
+- [CricAPI Players API](https://apis.io/apis/cricapi/cricapi-players-api/) — Player listing and search
+- [CricAPI Series API](https://apis.io/apis/cricapi/cricapi-series-api/) — Cricket series list and search
 
-| Name | Description | Docs |
-|------|-------------|------|
-| Cricket Data API | Live scores, ball-by-ball updates, player statistics, match details, team rankings, schedules, historical data, and fantasy cricket endpoints | [Docs](https://cricketdata.org/how-to-use-cricket-data-api.aspx) |
+### Published properties
 
-## Plans, Rate Limits, and FinOps
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-CricAPI uses a flat-rate tiered billing model with no overage charges. Plans are differentiated by daily API hit quotas.
+#### Agentic access (1)
 
-| Plan | Price/Month | Daily Hits |
-|------|-------------|------------|
-| Lifetime Free | $0.00 | 100 |
-| Plan S | $5.99 | 2,000 |
-| Plan M | $12.99 | 10,000 |
-| Plan L | $29.99 | 100,000 |
-| Plan U | $64.99 | Unlimited |
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Plans:** [plans/cricapi-plans-pricing.yml](plans/cricapi-plans-pricing.yml)
-- **Rate Limits:** [rate-limits/cricapi-rate-limits.yml](rate-limits/cricapi-rate-limits.yml)
-- **FinOps:** [finops/cricapi-finops.yml](finops/cricapi-finops.yml)
+- [Cricapi Agentic Access](https://apis.io/agentic-access/cricapi/cricapi-agentic-access/)
 
-Each API response includes in-band hit-count tracking. There are no contracts, and cancellation is instant.
+#### JSON Schema (3)
 
-## Timestamps
+The data models the API reads and writes.
 
-- **Created:** 2026-06-12
-- **Modified:** 2026-06-12
+- [CricAPI Match](https://apis.io/schemas/cricapi/cricapi-match/)
+- [CricAPI Player](https://apis.io/schemas/cricapi/cricapi-player/)
+- [CricAPI Series](https://apis.io/schemas/cricapi/cricapi-series/)
 
-## Common
+#### JSON-LD (1)
 
-| Type | URL |
-|------|-----|
-| Website | https://www.cricapi.com/ |
-| Website | https://cricketdata.org/ |
-| Documentation | https://cricketdata.org/how-to-use-cricket-data-api.aspx |
-| Pricing | https://cricketdata.org/pricing/ |
-| Blog | https://cricketdata.org/blog/ |
-| Status Page | https://stats.uptimerobot.com/PpnXLf0Mpm |
-| X / Twitter | https://twitter.com/cricapi |
-| Forum | https://cricketdata.org/forum/ |
-| Contact | https://cricketdata.org/contact/ |
+Linked-data contexts for the provider's vocabulary.
 
-## Maintainers
+- [Cricapi Context](https://apis.io/jsonld/cricapi/cricapi-context/)
 
-| Name | Email |
-|------|-------|
-| Kin Lane | kin@apievangelist.com |
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [CricAPI Cricket Data Vocabulary](https://apis.io/vocabularies/cricapi/cricapi-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Cricapi Match Example](https://apis.io/examples/cricapi/cricapi-match-example/)
+- [Cricapi Player Example](https://apis.io/examples/cricapi/cricapi-player-example/)
+- [Cricapi Series Example](https://apis.io/examples/cricapi/cricapi-series-example/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [CricAPI Cricket Data Fantasy API](https://apis.io/collections/cricapi/open-cricapi-fantasy-api/)
+- [CricAPI Cricket Data Fantasy Generic API](https://apis.io/collections/cricapi/open-cricapi-generic-api/)
+- [CricAPI Cricket Data Fantasy Info API](https://apis.io/collections/cricapi/open-cricapi-info-api/)
+- [CricAPI Cricket Data Fantasy Matches API](https://apis.io/collections/cricapi/open-cricapi-matches-api/)
+- [CricAPI Cricket Data Fantasy Players API](https://apis.io/collections/cricapi/open-cricapi-players-api/)
+- [CricAPI Cricket Data Fantasy Series API](https://apis.io/collections/cricapi/open-cricapi-series-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CricAPI — jsonschema rules](https://apis.io/rules/cricapi/cricapi-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Cricapi Authentication](https://apis.io/security/cricapi/cricapi-authentication/)
+- [Cricapi Domain Security](https://apis.io/security/cricapi/cricapi-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Cricapi Plans Pricing](https://apis.io/plans/cricapi/cricapi-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Cricapi Rate Limits](https://apis.io/rate-limits/cricapi/cricapi-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cricapi Finops](https://apis.io/finops/cricapi/cricapi-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.cricapi.com/)
+- [Documentation](https://cricketdata.org/how-to-use-cricket-data-api.aspx)
+- [Pricing](https://cricketdata.org/pricing/)
+- [Blog](https://cricketdata.org/blog/)
+- [Status](https://stats.uptimerobot.com/PpnXLf0Mpm)
+
+## API Evangelist rating
+
+**Kin Score 37.4** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 60.9 |
+| Contract governance | 23.5 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 18.4 |
+
+**Agent readiness 22.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cricapi/](https://apis.io/providers/cricapi/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for CricAPI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cricapi/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
