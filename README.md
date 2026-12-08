@@ -89,7 +89,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cricapi Agentic Access](https://apis.io/agentic-access/cricapi/cricapi-agentic-access/)
+- [CricAPI Agentic Access](https://apis.io/agentic-access/cricapi/cricapi-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -115,9 +115,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Cricapi Match Example](https://apis.io/examples/cricapi/cricapi-match-example/)
-- [Cricapi Player Example](https://apis.io/examples/cricapi/cricapi-player-example/)
-- [Cricapi Series Example](https://apis.io/examples/cricapi/cricapi-series-example/)
+- [CricAPI Match Example](https://apis.io/examples/cricapi/cricapi-match-example/)
+- [CricAPI Player Example](https://apis.io/examples/cricapi/cricapi-player-example/)
+- [CricAPI Series Example](https://apis.io/examples/cricapi/cricapi-series-example/)
 
 #### Collections (6)
 
@@ -130,36 +130,48 @@ Postman and Open Collection request collections.
 - [CricAPI Cricket Data Fantasy Players API](https://apis.io/collections/cricapi/open-cricapi-players-api/)
 - [CricAPI Cricket Data Fantasy Series API](https://apis.io/collections/cricapi/open-cricapi-series-api/)
 
-#### Governance rules (1)
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [CricAPI Fantasy Api Certification Overlay](https://apis.io/overlays/cricapi/cricapi-fantasy-api-certification-overlay/)
+- [CricAPI Generic Api Certification Overlay](https://apis.io/overlays/cricapi/cricapi-generic-api-certification-overlay/)
+- [CricAPI Info Api Certification Overlay](https://apis.io/overlays/cricapi/cricapi-info-api-certification-overlay/)
+- [CricAPI Matches Api Certification Overlay](https://apis.io/overlays/cricapi/cricapi-matches-api-certification-overlay/)
+- [CricAPI Players Api Certification Overlay](https://apis.io/overlays/cricapi/cricapi-players-api-certification-overlay/)
+- [CricAPI Series Api Certification Overlay](https://apis.io/overlays/cricapi/cricapi-series-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [CricAPI — jsonschema rules](https://apis.io/rules/cricapi/cricapi-jsonschema-spectral-rules/)
+- [CricAPI API Rules](https://apis.io/rules/cricapi/cricapi-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cricapi Authentication](https://apis.io/security/cricapi/cricapi-authentication/)
-- [Cricapi Domain Security](https://apis.io/security/cricapi/cricapi-domain-security/)
+- [CricAPI Authentication](https://apis.io/security/cricapi/cricapi-authentication/)
+- [CricAPI Domain Security](https://apis.io/security/cricapi/cricapi-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cricapi Plans Pricing](https://apis.io/plans/cricapi/cricapi-plans-pricing/)
+- [CricAPI Plans Pricing](https://apis.io/plans/cricapi/cricapi-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cricapi Rate Limits](https://apis.io/rate-limits/cricapi/cricapi-rate-limits/)
+- [CricAPI Rate Limits](https://apis.io/rate-limits/cricapi/cricapi-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cricapi Finops](https://apis.io/finops/cricapi/cricapi-finops/)
+- [CricAPI Finops](https://apis.io/finops/cricapi/cricapi-finops/)
 
 ## Where to find this API
 
@@ -169,22 +181,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://cricketdata.org/how-to-use-cricket-data-api.aspx)
 - [Pricing](https://cricketdata.org/pricing/)
 - [Blog](https://cricketdata.org/blog/)
+- [Terms of service](https://www.cricapi.com/terms.aspx)
 - [Status](https://stats.uptimerobot.com/PpnXLf0Mpm)
 
 ## API Evangelist rating
 
-**Kin Score 37.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 60.9 |
+| Contract quality | 68.9 |
 | Contract governance | 23.5 |
-| Operational transparency | 23.7 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 18.4 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 29.8 |
+| Access clarity | 14.9 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 38.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,8 +207,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -207,8 +220,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cricapi/](https://apis.io/providers/cricapi/).
 
